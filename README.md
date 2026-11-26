@@ -18,7 +18,7 @@ This repository contains from-scratch data structure implementations, algorithmi
 * **Capabilities:** Guarantees $O(\log n)$ worst-case insertion, deletion, and lookup via automated left/right tree rotations and balance-factor tracking.
 * **Benchmarking:** Evaluated indexing and query latency across datasets scaling up to 100,000 records.
 
-### 2. Heap & Depth-First Search (DFS) Validation Pipeline
+### 2. Heap & Depth-First Search Validation Pipeline
 * **Implementation:** Binary heap priority queue paired with a Depth-First Search (DFS) traversal and validation pipeline.
 * **Capabilities:** Processes and validates structural integrity across multi-file structured datasets (`Data Set 1` through `Data Set 5`), tracking node visits and heap ordering invariants.
 
